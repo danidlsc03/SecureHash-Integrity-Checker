@@ -24,8 +24,8 @@ El proyecto demuestra la aplicación práctica del **"Efecto Avalancha"** en cri
 
 1.  **Clonar el repositorio:**
     ```bash
-    git clone [https://github.com/TU_USUARIO/SecureHash.git](https://github.com/TU_USUARIO/SecureHash.git)
-    cd SecureHash
+    git clone [https://github.com/danidlsc03/SecureHash-Integrity-Checker.git](https://github.com/danidlsc03/SecureHash-Integrity-Checker.git)
+    cd SecureHash-Integrity-Checker
     ```
 
 2.  **Instalar dependencias:**
@@ -42,7 +42,11 @@ El proyecto demuestra la aplicación práctica del **"Efecto Avalancha"** en cri
     Abre tu navegador en `http://127.0.0.1:5000`
 
 ## 📸 Capturas de Pantalla
-*(Sube aquí una captura de tu proyecto funcionando)*
+![alt text](image-6.png)![alt text](image-7.png)![alt text](image-8.png)
+![alt text](image.png)
+![alt text](image-1.png)
+![alt text](image-2.png)![alt text](image-3.png)
+![alt text](image-4.png) ![alt text](image-5.png)
 
 ---
 Desarrollado para la materia de **Seguridad Informática**.
